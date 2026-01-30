@@ -3,7 +3,7 @@ import express from 'express';
 import cors from 'cors';
 // 2. Import types specifically using the 'import type' keyword
 import type { Application, Request, Response } from 'express';
-import { Film } from './models/Film.ts'; // Note the .js extension for ESM!
+
 import { addFilm, getAllFilms } from './controllers/filmController.ts';
 import mongoose from 'mongoose';
 import 'dotenv/config'; // Automatically loads your .env file
