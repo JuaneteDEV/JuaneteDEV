@@ -1,0 +1,20 @@
+
+.film-grid {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 8px;
+    width: 250px;
+    height: 200px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.card:hover{
+    height: 300px;
+    
+}
